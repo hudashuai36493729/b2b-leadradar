@@ -1,0 +1,95 @@
+{
+  "leads": [
+    {
+      "company": "深圳市智家云科技有限公司",
+      "business": "智能家居控制系统、全屋智能解决方案",
+      "industry": "智能家居",
+      "region": "深圳",
+      "website": "www.zhijiayun.com",
+      "phone": "0755-88886666",
+      "email": "contact@zhijiayun.com",
+      "address": "深圳市南山区科技园南区",
+      "contacts": [
+        {"name": "王强", "title": "销售总监", "phone": "13800000001", "email": "wangqiang@zhijiayun.com", "wechat": "", "linkedin": ""}
+      ],
+      "sources": [
+        {"name": "企查查", "url": "https://www.qcc.com", "trusted": true},
+        {"name": "官网", "url": "https://www.zhijiayun.com", "trusted": true}
+      ],
+      "credibility": 2,
+      "status": "contacted",
+      "tags": ["重点", "深圳"],
+      "follow_up_date": "2026-12-05",
+      "created_at": "2026-11-28T10:00:00+08:00",
+      "updated_at": "2026-11-30T15:00:00+08:00",
+      "notes": "已电话初步沟通，对智能门锁方案有兴趣"
+    },
+    {
+      "company": "杭州绿能电气设备有限公司",
+      "business": "光伏逆变器、储能设备制造",
+      "industry": "新能源",
+      "region": "杭州",
+      "website": "www.lvneng.com",
+      "phone": "0571-66668888",
+      "email": "",
+      "address": "杭州市余杭区未来科技城",
+      "contacts": [],
+      "sources": [
+        {"name": "行业展会名录", "url": "", "trusted": true}
+      ],
+      "credibility": 1,
+      "status": "new",
+      "tags": ["新能源"],
+      "follow_up_date": "",
+      "created_at": "2026-12-01T09:30:00+08:00",
+      "updated_at": "2026-12-01T09:30:00+08:00",
+      "notes": ""
+    },
+    {
+      "company": "北京云启人工智能有限公司",
+      "business": "企业级 AI 客服、智能语音机器人",
+      "industry": "人工智能",
+      "region": "北京",
+      "website": "www.yunqi-ai.cn",
+      "phone": "010-55556666",
+      "email": "bd@yunqi-ai.cn",
+      "address": "北京市海淀区中关村软件园",
+      "contacts": [
+        {"name": "李娜", "title": "商务经理", "phone": "", "email": "lina@yunqi-ai.cn", "wechat": "lina_ai", "linkedin": ""}
+      ],
+      "sources": [
+        {"name": "企查查", "url": "https://www.qcc.com", "trusted": true},
+        {"name": "官网", "url": "https://www.yunqi-ai.cn", "trusted": true},
+        {"name": "招聘网站", "url": "https://www.liepin.com", "trusted": true}
+      ],
+      "credibility": 3,
+      "status": "qualified",
+      "tags": ["重点", "AI"],
+      "follow_up_date": "2026-12-03",
+      "created_at": "2026-11-20T14:00:00+08:00",
+      "updated_at": "2026-12-02T10:00:00+08:00",
+      "notes": "已确认采购意向，等报价"
+    },
+    {
+      "company": "广州匠心食品机械有限公司",
+      "business": "烘焙设备、食品加工机械",
+      "industry": "食品机械",
+      "region": "广州",
+      "website": "",
+      "phone": "020-33334444",
+      "email": "",
+      "address": "广州市番禺区",
+      "contacts": [],
+      "sources": [
+        {"name": "论坛提及", "url": "", "trusted": false}
+      ],
+      "credibility": 0,
+      "status": "disqualified",
+      "tags": [],
+      "follow_up_date": "",
+      "created_at": "2026-11-15T11:00:00+08:00",
+      "updated_at": "2026-11-18T16:00:00+08:00",
+      "notes": "规模过小，暂不合作"
+    }
+  ]
+}

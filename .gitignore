@@ -1,0 +1,31 @@
+# 数据目录（线索库 / 搜索历史 / 导出文件）
+data/
+data-*/
+*.jsonl
+leads.json
+search-history.json
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 密钥（不要把 API key 提交进仓库）
+.env
+.env.*
+!.env.example
+
+# PyInstaller 临时
+*.spec.bak

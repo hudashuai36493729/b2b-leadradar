@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leadradar"
+version = "0.3.0"
+description = "B2B 获客雷达 · B2B 精准客户线索挖掘与获客管理"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "B2B 获客雷达" }]
+
+[project.scripts]
+leadradar = "leadlib.cli:main"
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.0"]
+
+[tool.setuptools]
+packages = ["leadlib"]
