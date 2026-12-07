@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B2B 获客雷达 · 智能客户线索引擎</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #0f172a;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(99,102,241,.16), transparent 60%),
+        radial-gradient(1000px 500px at 100% 0%, rgba(168,85,247,.14), transparent 55%),
+        radial-gradient(900px 500px at 50% 110%, rgba(6,182,212,.10), transparent 60%),
+        #f6f8fc;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 64px 24px 80px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      color: #4338ca; background: rgba(99,102,241,.10); border: 1px solid rgba(99,102,241,.22);
+    }
+    h1 {
+      margin-top: 22px; font-size: clamp(34px, 6vw, 56px); line-height: 1.1; letter-spacing: -.02em;
+    }
+    h1 .grad {
+      background: linear-gradient(120deg, #6366f1, #a855f7 55%, #06b6d4);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .sub { margin-top: 16px; font-size: 17px; line-height: 1.8; color: #475569; max-width: 760px; }
+    .cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 24px; border-radius: 14px; font-size: 15px; font-weight: 700;
+      text-decoration: none; transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      color: #fff; background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      box-shadow: 0 14px 30px rgba(99,102,241,.30);
+    }
+    .btn-ghost { color: #1e293b; background: #fff; border: 1px solid #e2e8f0; box-shadow: 0 6px 18px rgba(15,23,42,.06); }
+    .grid { margin-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card {
+      background: rgba(255,255,255,.85); border: 1px solid #e8edf5; border-radius: 20px;
+      padding: 22px 22px 20px; box-shadow: 0 10px 30px rgba(15,23,42,.05);
+      backdrop-filter: blur(8px);
+    }
+    .card .ico { font-size: 26px; }
+    .card h3 { margin-top: 12px; font-size: 16px; }
+    .card p { margin-top: 8px; font-size: 13.5px; line-height: 1.7; color: #64748b; }
+    .note {
+      margin-top: 56px; padding: 18px 22px; border-radius: 16px;
+      background: rgba(251,191,36,.10); border: 1px solid rgba(251,191,36,.35);
+      font-size: 13.5px; line-height: 1.8; color: #78350f;
+    }
+    footer { margin-top: 48px; font-size: 12.5px; color: #94a3b8; text-align: center; }
+    a.inline { color: #4338ca; text-decoration: none; font-weight: 600; }
+    a.inline:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">🎯 智能 B2B 获客引擎 · 演示版</span>
+    <h1>B2B <span class="grad">获客雷达</span></h1>
+    <p class="sub">
+      从「搜企业」到「入库跟进」的一站式 B2B 获客工具：内置 7 种企业/地图数据源，
+      支持 AI 一键筛选与自动分组入库，线索库、跟进提醒、触达文案一应俱全。
+      本页是它的<b>网页演示版</b>，打开即可点、无需安装。
+    </p>
+
+    <div class="cta">
+      <a class="btn btn-primary" href="./demo/">🚀 打开在线演示</a>
+      <a class="btn btn-ghost" href="https://github.com/hudashuai36493729/b2b-leadradar">⭐ GitHub 仓库</a>
+      <a class="btn btn-ghost" href="https://github.com/hudashuai36493729/b2b-leadradar/releases/latest">⬇️ 下载桌面版</a>
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="ico">🔍</div><h3>多源企业搜索</h3><p>高德地图 POI、天眼查、CNBizAPI、企查查、Serper、Bing、LinkedIn，自由组合。</p></div>
+      <div class="card"><div class="ico">🤖</div><h3>一键获客</h3><p>自动搜索 → AI 识别筛选 → 去重 → 按「线索组」批量入库，无需手工操作。</p></div>
+      <div class="card"><div class="ico">🗂️</div><h3>线索库与分组</h3><p>线索卡片网格、行业/地域/状态筛选、分组聚合、关键词全文搜索。</p></div>
+      <div class="card"><div class="ico">⏰</div><h3>跟进提醒</h3><p>逾期 / 今天 / 即将到期三档提醒，避免线索沉睡。</p></div>
+      <div class="card"><div class="ico">✍️</div><h3>触达文案</h3><p>按语气与渠道（邮件/微信/电话）生成开发信，可复制后手动发送。</p></div>
+      <div class="card"><div class="ico">📤</div><h3>数据导出</h3><p>一键导出 CSV / Excel，方便二次加工或导入 CRM。</p></div>
+    </div>
+
+    <div class="note">
+      ⚠️ <b>关于演示版：</b>GitHub Pages 只能托管静态网页，无法运行 Python 后端。
+      所以本演示页用前端模拟数据展示完整界面与交互（搜索、AI 筛选、入库等均为模拟结果）。
+      真实数据、真实搜索与 AI 筛选请使用
+      <a class="inline" href="https://github.com/hudashuai36493729/b2b-leadradar/releases/latest">桌面版 / 本地部署</a>，
+      详见 <a class="inline" href="https://github.com/hudashuai36493729/b2b-leadradar/blob/main/docs/项目介绍.md">项目介绍</a>。
+    </div>
+
+    <footer>B2B 获客雷达 · 代码开源（MIT） · 数据仅存储于本地</footer>
+  </div>
+</body>
+</html>

@@ -31,6 +31,9 @@
 
   // ---- 工具 ----
   async function api(path, opts = {}) {
+    if (window.DEMO_MODE && typeof window.demoApi === "function") {
+      return window.demoApi(path, opts);
+    }
     const headers = { "Content-Type": "application/json", ...(opts.headers || {}) };
     if (state.token) headers["X-Auth-Token"] = state.token;
     const res = await fetch(API + path, { ...opts, headers });
@@ -606,6 +609,10 @@
 
   // ---- 导出 ----
   async function doExport(fmt) {
+    if (window.DEMO_MODE && typeof window.demoExport === "function") {
+      window.demoExport(fmt);
+      return;
+    }
     try {
       const headers = {};
       if (state.token) headers["X-Auth-Token"] = state.token;
