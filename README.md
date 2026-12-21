@@ -6,6 +6,8 @@
 
 > 📖 想先了解项目全貌（背景、架构、设计取舍）？看 [项目介绍](docs/项目介绍.md)。
 
+📦 **下载**：[GitHub Release 下载](https://github.com/hudashuai36493729/b2b-leadradar/releases/latest)
+
 🖥️ **在线演示**：[https://hudashuai36493729.github.io/b2b-leadradar/](https://hudashuai36493729.github.io/b2b-leadradar/)（Web 管理界面展示版）
 
 ## 它是什么
