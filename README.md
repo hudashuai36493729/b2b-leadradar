@@ -6,6 +6,8 @@
 
 > 📖 想先了解项目全貌（背景、架构、设计取舍）？看 [项目介绍](docs/项目介绍.md)。
 
+🖥️ **在线演示**：[https://hudashuai36493729.github.io/b2b-leadradar/](https://hudashuai36493729.github.io/b2b-leadradar/)（Web 管理界面展示版）
+
 ## 它是什么
 
 - **获客（找客户）**：按「行业 / 产品 / 地域 / 公司类型」联网搜索目标公司，多渠道交叉验证，提取公开联系方式（官网、企查查、招聘、行业门户等）。
@@ -380,6 +382,18 @@ python leadradar.py send --id abc123 --to ceo@x.com       # 指定收件人
 
 - **批量导入格式**：支持 CSV / Excel 直接导入；
 - **跟进时间线**：给每条线索记录完整的沟通历史。
+
+## 🖼️ 界面预览
+
+<div align="center">
+  <img src="docs/screenshots/01-list.jpg" width="31%" alt="线索列表" />
+  <img src="docs/screenshots/02-find.jpg" width="31%" alt="智能获客" />
+  <img src="docs/screenshots/03-add.jpg" width="31%" alt="新增线索" />
+  <img src="docs/screenshots/04-followups.jpg" width="31%" alt="跟进" />
+  <img src="docs/screenshots/05-pitch.jpg" width="31%" alt="AI 触达" />
+  <img src="docs/screenshots/06-settings.jpg" width="31%" alt="设置" />
+  <img src="docs/screenshots/07-about.jpg" width="31%" alt="关于" />
+</div>
 
 ## ⚠️ 合规提示
 
